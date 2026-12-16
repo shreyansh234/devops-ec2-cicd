@@ -1,4 +1,4 @@
-# DevOps EC2 CI/CD Deployment
+EC2 CI/CD Deployment
 
 A simple DevOps project that demonstrates how to automatically deploy a web application to an AWS EC2 instance using GitHub Actions.
 
